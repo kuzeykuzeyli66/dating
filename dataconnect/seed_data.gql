@@ -1,0 +1,94 @@
+mutation CreateSeedData @transaction @auth(level: PUBLIC, insecureReason: "This operation is safe to expose to the public") {
+  user_insertMany(data: [
+    {
+      id: "550e8400-e29b-41d4-a716-446655440000",
+      displayName: "demouser1",
+      createdAt: "2024-04-28T12:00:00Z"
+    },
+    {
+      id: "550e8400-e29b-41d4-a716-446655440001",
+      displayName: "demouser2",
+      createdAt: "2024-04-28T12:00:00Z"
+    }
+  ])
+  movie_insertMany(data: [
+    {
+      id: "550e8400-e29b-41d4-a716-446655440002",
+      title: "Example Movie 1",
+      year: 2020,
+      createdAt: "2024-04-28T12:00:00Z"
+    },
+    {
+      id: "550e8400-e29b-41d4-a716-446655440003",
+      title: "Example Movie 2",
+      year: 2021,
+      createdAt: "2024-04-28T12:00:00Z"
+    }
+  ])
+  movieList_insertMany(data: [
+    {
+      id: "550e8400-e29b-41d4-a716-446655440004",
+      name: "Example List 1",
+      userId: "550e8400-e29b-41d4-a716-446655440000",
+      createdAt: "2024-04-28T12:00:00Z",
+      updatedAt: "2024-04-28T12:00:00Z"
+    },
+    {
+      id: "550e8400-e29b-41d4-a716-446655440005",
+      name: "Example List 2",
+      userId: "550e8400-e29b-41d4-a716-446655440001",
+      createdAt: "2024-04-28T12:00:00Z",
+      updatedAt: "2024-04-28T12:00:00Z"
+    }
+  ])
+  movieListItem_insertMany(data: [
+    {
+      id: "550e8400-e29b-41d4-a716-446655440006",
+      movieId: "550e8400-e29b-41d4-a716-446655440002",
+      movieListId: "550e8400-e29b-41d4-a716-446655440004",
+      position: 1
+    },
+    {
+      id: "550e8400-e29b-41d4-a716-446655440007",
+      movieId: "550e8400-e29b-41d4-a716-446655440003",
+      movieListId: "550e8400-e29b-41d4-a716-446655440005",
+      position: 1
+    }
+  ])
+  watch_insertMany(data: [
+    {
+      id: "550e8400-e29b-41d4-a716-446655440008",
+      movieId: "550e8400-e29b-41d4-a716-446655440002",
+      userId: "550e8400-e29b-41d4-a716-446655440000",
+      watchDate: "2024-04-28",
+      createdAt: "2024-04-28T12:00:00Z"
+    },
+    {
+      id: "550e8400-e29b-41d4-a716-446655440009",
+      movieId: "550e8400-e29b-41d4-a716-446655440003",
+      userId: "550e8400-e29b-41d4-a716-446655440001",
+      watchDate: "2024-04-27",
+      createdAt: "2024-04-28T12:00:00Z"
+    }
+  ])
+  review_insertMany(data: [
+    {
+      id: "550e8400-e29b-41d4-a716-446655440010",
+      movieId: "550e8400-e29b-41d4-a716-446655440002",
+      userId: "550e8400-e29b-41d4-a716-446655440000",
+      watchId: "550e8400-e29b-41d4-a716-446655440008",
+      rating: 5,
+      createdAt: "2024-04-28T12:00:00Z",
+      updatedAt: "2024-04-28T12:00:00Z"
+    },
+    {
+      id: "550e8400-e29b-41d4-a716-446655440011",
+      movieId: "550e8400-e29b-41d4-a716-446655440003",
+      userId: "550e8400-e29b-41d4-a716-446655440001",
+      watchId: "550e8400-e29b-41d4-a716-446655440009",
+      rating: 4,
+      createdAt: "2024-04-28T12:00:00Z",
+      updatedAt: "2024-04-28T12:00:00Z"
+    }
+  ])
+}

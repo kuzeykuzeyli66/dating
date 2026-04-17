@@ -1,0 +1,440 @@
+[2026-02-08 18:38:59] === REQUEST: action=process, conv=57 ===
+[2026-02-08 18:38:59] ENV file: /home/kuzeyazi/public_html/datingtp/admin/../.env
+[2026-02-08 18:38:59] OpenAI Key: sk-proj-UG..., Model: gpt-4o-mini
+[2026-02-08 18:38:59] conversation_auto_reply table OK
+[2026-02-08 18:38:59] Delay settings: min=15, max=45
+[2026-02-08 18:38:59] Routing to action: process
+[2026-02-08 18:38:59] --- processAutoReply START ---
+[2026-02-08 18:38:59] STEP 1 OK: API key exists
+[2026-02-08 18:38:59] STEP 2 OK: Auto-reply is active
+[2026-02-08 18:39:00] STEP 3 OK: Conversation found, user1=8, user2=18
+[2026-02-08 18:39:00] STEP 4 OK: customer=18(kuzeyte3), bot=8(Fatma, type=bot)
+[2026-02-08 18:39:00] STEP 5 OK: Bot profile found
+[2026-02-08 18:39:00] STEP 6: Last message id=1515, sender_id=18, sender_type=customer, content=selam
+[2026-02-08 18:39:00] STEP 6 OK: Last message is from customer
+[2026-02-08 18:39:00] STEP 7: msgId=1515, delay=18s, elapsed=-10458s, created_at=2026-02-08 21:33:18
+[2026-02-08 18:39:00] STOP: Waiting for delay. remaining=10476s
+[2026-02-08 18:39:01] === REQUEST: action=process, conv=57 ===
+[2026-02-08 18:39:01] ENV file: /home/kuzeyazi/public_html/datingtp/admin/../.env
+[2026-02-08 18:39:01] OpenAI Key: sk-proj-UG..., Model: gpt-4o-mini
+[2026-02-08 18:39:01] conversation_auto_reply table OK
+[2026-02-08 18:39:01] Delay settings: min=15, max=45
+[2026-02-08 18:39:01] Routing to action: process
+[2026-02-08 18:39:01] --- processAutoReply START ---
+[2026-02-08 18:39:01] STEP 1 OK: API key exists
+[2026-02-08 18:39:01] STEP 2 OK: Auto-reply is active
+[2026-02-08 18:39:01] STEP 3 OK: Conversation found, user1=8, user2=18
+[2026-02-08 18:39:01] STEP 4 OK: customer=18(kuzeyte3), bot=8(Fatma, type=bot)
+[2026-02-08 18:39:01] STEP 5 OK: Bot profile found
+[2026-02-08 18:39:01] STEP 6: Last message id=1515, sender_id=18, sender_type=customer, content=selam
+[2026-02-08 18:39:01] STEP 6 OK: Last message is from customer
+[2026-02-08 18:39:01] STEP 7: msgId=1515, delay=18s, elapsed=-10457s, created_at=2026-02-08 21:33:18
+[2026-02-08 18:39:01] STOP: Waiting for delay. remaining=10475s
+[2026-02-08 18:39:04] === REQUEST: action=process, conv=57 ===
+[2026-02-08 18:39:04] ENV file: /home/kuzeyazi/public_html/datingtp/admin/../.env
+[2026-02-08 18:39:04] OpenAI Key: sk-proj-UG..., Model: gpt-4o-mini
+[2026-02-08 18:39:04] conversation_auto_reply table OK
+[2026-02-08 18:39:04] Delay settings: min=15, max=45
+[2026-02-08 18:39:04] Routing to action: process
+[2026-02-08 18:39:04] --- processAutoReply START ---
+[2026-02-08 18:39:04] STEP 1 OK: API key exists
+[2026-02-08 18:39:04] STEP 2 OK: Auto-reply is active
+[2026-02-08 18:39:04] STEP 3 OK: Conversation found, user1=8, user2=18
+[2026-02-08 18:39:04] STEP 4 OK: customer=18(kuzeyte3), bot=8(Fatma, type=bot)
+[2026-02-08 18:39:04] STEP 5 OK: Bot profile found
+[2026-02-08 18:39:04] STEP 6: Last message id=1515, sender_id=18, sender_type=customer, content=selam
+[2026-02-08 18:39:04] STEP 6 OK: Last message is from customer
+[2026-02-08 18:39:04] STEP 7: msgId=1515, delay=18s, elapsed=-10454s, created_at=2026-02-08 21:33:18
+[2026-02-08 18:39:04] STOP: Waiting for delay. remaining=10472s
+[2026-02-08 18:39:06] === REQUEST: action=process, conv=57 ===
+[2026-02-08 18:39:06] ENV file: /home/kuzeyazi/public_html/datingtp/admin/../.env
+[2026-02-08 18:39:06] OpenAI Key: sk-proj-UG..., Model: gpt-4o-mini
+[2026-02-08 18:39:06] conversation_auto_reply table OK
+[2026-02-08 18:39:06] Delay settings: min=15, max=45
+[2026-02-08 18:39:06] Routing to action: process
+[2026-02-08 18:39:06] --- processAutoReply START ---
+[2026-02-08 18:39:06] STEP 1 OK: API key exists
+[2026-02-08 18:39:06] STEP 2 OK: Auto-reply is active
+[2026-02-08 18:39:06] STEP 3 OK: Conversation found, user1=8, user2=18
+[2026-02-08 18:39:06] STEP 4 OK: customer=18(kuzeyte3), bot=8(Fatma, type=bot)
+[2026-02-08 18:39:06] STEP 5 OK: Bot profile found
+[2026-02-08 18:39:06] STEP 6: Last message id=1515, sender_id=18, sender_type=customer, content=selam
+[2026-02-08 18:39:06] STEP 6 OK: Last message is from customer
+[2026-02-08 18:39:06] STEP 7: msgId=1515, delay=18s, elapsed=-10452s, created_at=2026-02-08 21:33:18
+[2026-02-08 18:39:06] STOP: Waiting for delay. remaining=10470s
+[2026-02-08 18:39:14] === REQUEST: action=process, conv=57 ===
+[2026-02-08 18:39:14] ENV file: /home/kuzeyazi/public_html/datingtp/admin/../.env
+[2026-02-08 18:39:14] OpenAI Key: sk-proj-UG..., Model: gpt-4o-mini
+[2026-02-08 18:39:14] conversation_auto_reply table OK
+[2026-02-08 18:39:14] Delay settings: min=15, max=45
+[2026-02-08 18:39:14] Routing to action: process
+[2026-02-08 18:39:14] --- processAutoReply START ---
+[2026-02-08 18:39:14] STEP 1 OK: API key exists
+[2026-02-08 18:39:14] STEP 2 OK: Auto-reply is active
+[2026-02-08 18:39:14] STEP 3 OK: Conversation found, user1=8, user2=18
+[2026-02-08 18:39:14] STEP 4 OK: customer=18(kuzeyte3), bot=8(Fatma, type=bot)
+[2026-02-08 18:39:14] STEP 5 OK: Bot profile found
+[2026-02-08 18:39:14] STEP 6: Last message id=1515, sender_id=18, sender_type=customer, content=selam
+[2026-02-08 18:39:14] STEP 6 OK: Last message is from customer
+[2026-02-08 18:39:14] STEP 7: msgId=1515, delay=18s, elapsed=-10444s, created_at=2026-02-08 21:33:18
+[2026-02-08 18:39:14] STOP: Waiting for delay. remaining=10462s
+[2026-02-08 18:39:16] === REQUEST: action=toggle, conv=59 ===
+[2026-02-08 18:39:16] ENV file: /home/kuzeyazi/public_html/datingtp/admin/../.env
+[2026-02-08 18:39:16] OpenAI Key: sk-proj-UG..., Model: gpt-4o-mini
+[2026-02-08 18:39:16] conversation_auto_reply table OK
+[2026-02-08 18:39:16] Delay settings: min=15, max=45
+[2026-02-08 18:39:16] Routing to action: toggle
+[2026-02-08 18:39:16] toggleAutoReply: conv=59, admin=1
+[2026-02-08 18:39:16] Toggle result: is_active=1
+[2026-02-08 18:39:19] === REQUEST: action=process, conv=59 ===
+[2026-02-08 18:39:19] ENV file: /home/kuzeyazi/public_html/datingtp/admin/../.env
+[2026-02-08 18:39:19] OpenAI Key: sk-proj-UG..., Model: gpt-4o-mini
+[2026-02-08 18:39:19] conversation_auto_reply table OK
+[2026-02-08 18:39:19] Delay settings: min=15, max=45
+[2026-02-08 18:39:19] Routing to action: process
+[2026-02-08 18:39:19] --- processAutoReply START ---
+[2026-02-08 18:39:19] STEP 1 OK: API key exists
+[2026-02-08 18:39:19] STEP 2 OK: Auto-reply is active
+[2026-02-08 18:39:19] STEP 3 OK: Conversation found, user1=5, user2=18
+[2026-02-08 18:39:19] STEP 4 OK: customer=18(kuzeyte3), bot=5(Elena, type=bot)
+[2026-02-08 18:39:19] STEP 5 OK: Bot profile found
+[2026-02-08 18:39:19] STEP 6: Last message id=1517, sender_id=18, sender_type=customer, content=selam
+[2026-02-08 18:39:19] STEP 6 OK: Last message is from customer
+[2026-02-08 18:39:19] STEP 7: msgId=1517, delay=35s, elapsed=-10786s, created_at=2026-02-08 21:39:05
+[2026-02-08 18:39:19] STOP: Waiting for delay. remaining=10821s
+[2026-02-08 18:39:22] === REQUEST: action=process, conv=59 ===
+[2026-02-08 18:39:22] ENV file: /home/kuzeyazi/public_html/datingtp/admin/../.env
+[2026-02-08 18:39:22] OpenAI Key: sk-proj-UG..., Model: gpt-4o-mini
+[2026-02-08 18:39:22] conversation_auto_reply table OK
+[2026-02-08 18:39:22] Delay settings: min=15, max=45
+[2026-02-08 18:39:22] Routing to action: process
+[2026-02-08 18:39:22] --- processAutoReply START ---
+[2026-02-08 18:39:22] STEP 1 OK: API key exists
+[2026-02-08 18:39:22] STEP 2 OK: Auto-reply is active
+[2026-02-08 18:39:22] STEP 3 OK: Conversation found, user1=5, user2=18
+[2026-02-08 18:39:22] STEP 4 OK: customer=18(kuzeyte3), bot=5(Elena, type=bot)
+[2026-02-08 18:39:22] STEP 5 OK: Bot profile found
+[2026-02-08 18:39:22] STEP 6: Last message id=1517, sender_id=18, sender_type=customer, content=selam
+[2026-02-08 18:39:22] STEP 6 OK: Last message is from customer
+[2026-02-08 18:39:22] STEP 7: msgId=1517, delay=35s, elapsed=-10783s, created_at=2026-02-08 21:39:05
+[2026-02-08 18:39:22] STOP: Waiting for delay. remaining=10818s
+[2026-02-08 18:39:25] === REQUEST: action=process, conv=59 ===
+[2026-02-08 18:39:25] ENV file: /home/kuzeyazi/public_html/datingtp/admin/../.env
+[2026-02-08 18:39:25] OpenAI Key: sk-proj-UG..., Model: gpt-4o-mini
+[2026-02-08 18:39:25] conversation_auto_reply table OK
+[2026-02-08 18:39:25] Delay settings: min=15, max=45
+[2026-02-08 18:39:25] Routing to action: process
+[2026-02-08 18:39:25] --- processAutoReply START ---
+[2026-02-08 18:39:25] STEP 1 OK: API key exists
+[2026-02-08 18:39:25] STEP 2 OK: Auto-reply is active
+[2026-02-08 18:39:25] STEP 3 OK: Conversation found, user1=5, user2=18
+[2026-02-08 18:39:25] STEP 4 OK: customer=18(kuzeyte3), bot=5(Elena, type=bot)
+[2026-02-08 18:39:25] STEP 5 OK: Bot profile found
+[2026-02-08 18:39:25] STEP 6: Last message id=1517, sender_id=18, sender_type=customer, content=selam
+[2026-02-08 18:39:25] STEP 6 OK: Last message is from customer
+[2026-02-08 18:39:25] STEP 7: msgId=1517, delay=35s, elapsed=-10780s, created_at=2026-02-08 21:39:05
+[2026-02-08 18:39:25] STOP: Waiting for delay. remaining=10815s
+[2026-02-08 18:39:28] === REQUEST: action=process, conv=59 ===
+[2026-02-08 18:39:28] ENV file: /home/kuzeyazi/public_html/datingtp/admin/../.env
+[2026-02-08 18:39:28] OpenAI Key: sk-proj-UG..., Model: gpt-4o-mini
+[2026-02-08 18:39:28] conversation_auto_reply table OK
+[2026-02-08 18:39:28] Delay settings: min=15, max=45
+[2026-02-08 18:39:28] Routing to action: process
+[2026-02-08 18:39:28] --- processAutoReply START ---
+[2026-02-08 18:39:28] STEP 1 OK: API key exists
+[2026-02-08 18:39:28] STEP 2 OK: Auto-reply is active
+[2026-02-08 18:39:28] STEP 3 OK: Conversation found, user1=5, user2=18
+[2026-02-08 18:39:28] STEP 4 OK: customer=18(kuzeyte3), bot=5(Elena, type=bot)
+[2026-02-08 18:39:28] STEP 5 OK: Bot profile found
+[2026-02-08 18:39:28] STEP 6: Last message id=1517, sender_id=18, sender_type=customer, content=selam
+[2026-02-08 18:39:28] STEP 6 OK: Last message is from customer
+[2026-02-08 18:39:28] STEP 7: msgId=1517, delay=35s, elapsed=-10777s, created_at=2026-02-08 21:39:05
+[2026-02-08 18:39:28] STOP: Waiting for delay. remaining=10812s
+[2026-02-08 18:39:31] === REQUEST: action=process, conv=59 ===
+[2026-02-08 18:39:31] ENV file: /home/kuzeyazi/public_html/datingtp/admin/../.env
+[2026-02-08 18:39:31] OpenAI Key: sk-proj-UG..., Model: gpt-4o-mini
+[2026-02-08 18:39:31] conversation_auto_reply table OK
+[2026-02-08 18:39:31] Delay settings: min=15, max=45
+[2026-02-08 18:39:31] Routing to action: process
+[2026-02-08 18:39:31] --- processAutoReply START ---
+[2026-02-08 18:39:31] STEP 1 OK: API key exists
+[2026-02-08 18:39:31] STEP 2 OK: Auto-reply is active
+[2026-02-08 18:39:31] STEP 3 OK: Conversation found, user1=5, user2=18
+[2026-02-08 18:39:31] STEP 4 OK: customer=18(kuzeyte3), bot=5(Elena, type=bot)
+[2026-02-08 18:39:31] STEP 5 OK: Bot profile found
+[2026-02-08 18:39:31] STEP 6: Last message id=1517, sender_id=18, sender_type=customer, content=selam
+[2026-02-08 18:39:31] STEP 6 OK: Last message is from customer
+[2026-02-08 18:39:31] STEP 7: msgId=1517, delay=35s, elapsed=-10774s, created_at=2026-02-08 21:39:05
+[2026-02-08 18:39:31] STOP: Waiting for delay. remaining=10809s
+[2026-02-08 18:39:34] === REQUEST: action=process, conv=59 ===
+[2026-02-08 18:39:34] ENV file: /home/kuzeyazi/public_html/datingtp/admin/../.env
+[2026-02-08 18:39:34] OpenAI Key: sk-proj-UG..., Model: gpt-4o-mini
+[2026-02-08 18:39:34] conversation_auto_reply table OK
+[2026-02-08 18:39:34] Delay settings: min=15, max=45
+[2026-02-08 18:39:34] Routing to action: process
+[2026-02-08 18:39:34] --- processAutoReply START ---
+[2026-02-08 18:39:34] STEP 1 OK: API key exists
+[2026-02-08 18:39:34] STEP 2 OK: Auto-reply is active
+[2026-02-08 18:39:34] STEP 3 OK: Conversation found, user1=5, user2=18
+[2026-02-08 18:39:34] STEP 4 OK: customer=18(kuzeyte3), bot=5(Elena, type=bot)
+[2026-02-08 18:39:34] STEP 5 OK: Bot profile found
+[2026-02-08 18:39:34] STEP 6: Last message id=1517, sender_id=18, sender_type=customer, content=selam
+[2026-02-08 18:39:34] STEP 6 OK: Last message is from customer
+[2026-02-08 18:39:34] STEP 7: msgId=1517, delay=35s, elapsed=-10771s, created_at=2026-02-08 21:39:05
+[2026-02-08 18:39:34] STOP: Waiting for delay. remaining=10806s
+[2026-02-08 18:39:37] === REQUEST: action=process, conv=59 ===
+[2026-02-08 18:39:37] ENV file: /home/kuzeyazi/public_html/datingtp/admin/../.env
+[2026-02-08 18:39:37] OpenAI Key: sk-proj-UG..., Model: gpt-4o-mini
+[2026-02-08 18:39:37] conversation_auto_reply table OK
+[2026-02-08 18:39:37] Delay settings: min=15, max=45
+[2026-02-08 18:39:37] Routing to action: process
+[2026-02-08 18:39:37] --- processAutoReply START ---
+[2026-02-08 18:39:37] STEP 1 OK: API key exists
+[2026-02-08 18:39:37] STEP 2 OK: Auto-reply is active
+[2026-02-08 18:39:37] STEP 3 OK: Conversation found, user1=5, user2=18
+[2026-02-08 18:39:37] STEP 4 OK: customer=18(kuzeyte3), bot=5(Elena, type=bot)
+[2026-02-08 18:39:37] STEP 5 OK: Bot profile found
+[2026-02-08 18:39:37] STEP 6: Last message id=1517, sender_id=18, sender_type=customer, content=selam
+[2026-02-08 18:39:37] STEP 6 OK: Last message is from customer
+[2026-02-08 18:39:37] STEP 7: msgId=1517, delay=35s, elapsed=-10768s, created_at=2026-02-08 21:39:05
+[2026-02-08 18:39:37] STOP: Waiting for delay. remaining=10803s
+[2026-02-08 18:39:40] === REQUEST: action=process, conv=59 ===
+[2026-02-08 18:39:40] ENV file: /home/kuzeyazi/public_html/datingtp/admin/../.env
+[2026-02-08 18:39:40] OpenAI Key: sk-proj-UG..., Model: gpt-4o-mini
+[2026-02-08 18:39:40] conversation_auto_reply table OK
+[2026-02-08 18:39:40] Delay settings: min=15, max=45
+[2026-02-08 18:39:40] Routing to action: process
+[2026-02-08 18:39:40] --- processAutoReply START ---
+[2026-02-08 18:39:40] STEP 1 OK: API key exists
+[2026-02-08 18:39:40] STEP 2 OK: Auto-reply is active
+[2026-02-08 18:39:40] STEP 3 OK: Conversation found, user1=5, user2=18
+[2026-02-08 18:39:40] STEP 4 OK: customer=18(kuzeyte3), bot=5(Elena, type=bot)
+[2026-02-08 18:39:40] STEP 5 OK: Bot profile found
+[2026-02-08 18:39:40] STEP 6: Last message id=1517, sender_id=18, sender_type=customer, content=selam
+[2026-02-08 18:39:40] STEP 6 OK: Last message is from customer
+[2026-02-08 18:39:40] STEP 7: msgId=1517, delay=35s, elapsed=-10765s, created_at=2026-02-08 21:39:05
+[2026-02-08 18:39:40] STOP: Waiting for delay. remaining=10800s
+[2026-02-08 18:39:43] === REQUEST: action=process, conv=59 ===
+[2026-02-08 18:39:43] ENV file: /home/kuzeyazi/public_html/datingtp/admin/../.env
+[2026-02-08 18:39:43] OpenAI Key: sk-proj-UG..., Model: gpt-4o-mini
+[2026-02-08 18:39:43] conversation_auto_reply table OK
+[2026-02-08 18:39:43] Delay settings: min=15, max=45
+[2026-02-08 18:39:43] Routing to action: process
+[2026-02-08 18:39:43] --- processAutoReply START ---
+[2026-02-08 18:39:43] STEP 1 OK: API key exists
+[2026-02-08 18:39:43] STEP 2 OK: Auto-reply is active
+[2026-02-08 18:39:43] STEP 3 OK: Conversation found, user1=5, user2=18
+[2026-02-08 18:39:43] STEP 4 OK: customer=18(kuzeyte3), bot=5(Elena, type=bot)
+[2026-02-08 18:39:43] STEP 5 OK: Bot profile found
+[2026-02-08 18:39:43] STEP 6: Last message id=1517, sender_id=18, sender_type=customer, content=selam
+[2026-02-08 18:39:43] STEP 6 OK: Last message is from customer
+[2026-02-08 18:39:43] STEP 7: msgId=1517, delay=35s, elapsed=-10762s, created_at=2026-02-08 21:39:05
+[2026-02-08 18:39:43] STOP: Waiting for delay. remaining=10797s
+[2026-02-08 18:39:46] === REQUEST: action=process, conv=59 ===
+[2026-02-08 18:39:46] ENV file: /home/kuzeyazi/public_html/datingtp/admin/../.env
+[2026-02-08 18:39:46] OpenAI Key: sk-proj-UG..., Model: gpt-4o-mini
+[2026-02-08 18:39:46] conversation_auto_reply table OK
+[2026-02-08 18:39:46] Delay settings: min=15, max=45
+[2026-02-08 18:39:46] Routing to action: process
+[2026-02-08 18:39:46] --- processAutoReply START ---
+[2026-02-08 18:39:46] STEP 1 OK: API key exists
+[2026-02-08 18:39:46] STEP 2 OK: Auto-reply is active
+[2026-02-08 18:39:46] STEP 3 OK: Conversation found, user1=5, user2=18
+[2026-02-08 18:39:46] STEP 4 OK: customer=18(kuzeyte3), bot=5(Elena, type=bot)
+[2026-02-08 18:39:46] STEP 5 OK: Bot profile found
+[2026-02-08 18:39:46] STEP 6: Last message id=1517, sender_id=18, sender_type=customer, content=selam
+[2026-02-08 18:39:46] STEP 6 OK: Last message is from customer
+[2026-02-08 18:39:46] STEP 7: msgId=1517, delay=35s, elapsed=-10759s, created_at=2026-02-08 21:39:05
+[2026-02-08 18:39:46] STOP: Waiting for delay. remaining=10794s
+[2026-02-08 18:39:49] === REQUEST: action=process, conv=59 ===
+[2026-02-08 18:39:49] ENV file: /home/kuzeyazi/public_html/datingtp/admin/../.env
+[2026-02-08 18:39:49] OpenAI Key: sk-proj-UG..., Model: gpt-4o-mini
+[2026-02-08 18:39:49] conversation_auto_reply table OK
+[2026-02-08 18:39:49] Delay settings: min=15, max=45
+[2026-02-08 18:39:49] Routing to action: process
+[2026-02-08 18:39:49] --- processAutoReply START ---
+[2026-02-08 18:39:49] STEP 1 OK: API key exists
+[2026-02-08 18:39:49] STEP 2 OK: Auto-reply is active
+[2026-02-08 18:39:49] STEP 3 OK: Conversation found, user1=5, user2=18
+[2026-02-08 18:39:49] STEP 4 OK: customer=18(kuzeyte3), bot=5(Elena, type=bot)
+[2026-02-08 18:39:49] STEP 5 OK: Bot profile found
+[2026-02-08 18:39:49] STEP 6: Last message id=1517, sender_id=18, sender_type=customer, content=selam
+[2026-02-08 18:39:49] STEP 6 OK: Last message is from customer
+[2026-02-08 18:39:49] STEP 7: msgId=1517, delay=35s, elapsed=-10756s, created_at=2026-02-08 21:39:05
+[2026-02-08 18:39:49] STOP: Waiting for delay. remaining=10791s
+[2026-02-08 18:39:52] === REQUEST: action=process, conv=59 ===
+[2026-02-08 18:39:52] ENV file: /home/kuzeyazi/public_html/datingtp/admin/../.env
+[2026-02-08 18:39:52] OpenAI Key: sk-proj-UG..., Model: gpt-4o-mini
+[2026-02-08 18:39:52] conversation_auto_reply table OK
+[2026-02-08 18:39:52] Delay settings: min=15, max=45
+[2026-02-08 18:39:52] Routing to action: process
+[2026-02-08 18:39:52] --- processAutoReply START ---
+[2026-02-08 18:39:52] STEP 1 OK: API key exists
+[2026-02-08 18:39:52] STEP 2 OK: Auto-reply is active
+[2026-02-08 18:39:52] STEP 3 OK: Conversation found, user1=5, user2=18
+[2026-02-08 18:39:52] STEP 4 OK: customer=18(kuzeyte3), bot=5(Elena, type=bot)
+[2026-02-08 18:39:52] STEP 5 OK: Bot profile found
+[2026-02-08 18:39:52] STEP 6: Last message id=1517, sender_id=18, sender_type=customer, content=selam
+[2026-02-08 18:39:52] STEP 6 OK: Last message is from customer
+[2026-02-08 18:39:52] STEP 7: msgId=1517, delay=35s, elapsed=-10753s, created_at=2026-02-08 21:39:05
+[2026-02-08 18:39:52] STOP: Waiting for delay. remaining=10788s
+[2026-02-08 18:39:55] === REQUEST: action=process, conv=59 ===
+[2026-02-08 18:39:55] ENV file: /home/kuzeyazi/public_html/datingtp/admin/../.env
+[2026-02-08 18:39:55] OpenAI Key: sk-proj-UG..., Model: gpt-4o-mini
+[2026-02-08 18:39:55] conversation_auto_reply table OK
+[2026-02-08 18:39:55] Delay settings: min=15, max=45
+[2026-02-08 18:39:55] Routing to action: process
+[2026-02-08 18:39:55] --- processAutoReply START ---
+[2026-02-08 18:39:55] STEP 1 OK: API key exists
+[2026-02-08 18:39:55] STEP 2 OK: Auto-reply is active
+[2026-02-08 18:39:55] STEP 3 OK: Conversation found, user1=5, user2=18
+[2026-02-08 18:39:55] STEP 4 OK: customer=18(kuzeyte3), bot=5(Elena, type=bot)
+[2026-02-08 18:39:55] STEP 5 OK: Bot profile found
+[2026-02-08 18:39:55] STEP 6: Last message id=1517, sender_id=18, sender_type=customer, content=selam
+[2026-02-08 18:39:55] STEP 6 OK: Last message is from customer
+[2026-02-08 18:39:55] STEP 7: msgId=1517, delay=35s, elapsed=-10750s, created_at=2026-02-08 21:39:05
+[2026-02-08 18:39:55] STOP: Waiting for delay. remaining=10785s
+[2026-02-08 18:39:57] === REQUEST: action=process, conv=59 ===
+[2026-02-08 18:39:57] ENV file: /home/kuzeyazi/public_html/datingtp/admin/../.env
+[2026-02-08 18:39:57] OpenAI Key: sk-proj-UG..., Model: gpt-4o-mini
+[2026-02-08 18:39:57] conversation_auto_reply table OK
+[2026-02-08 18:39:57] Delay settings: min=15, max=45
+[2026-02-08 18:39:57] Routing to action: process
+[2026-02-08 18:39:57] --- processAutoReply START ---
+[2026-02-08 18:39:57] STEP 1 OK: API key exists
+[2026-02-08 18:39:57] STEP 2 OK: Auto-reply is active
+[2026-02-08 18:39:57] STEP 3 OK: Conversation found, user1=5, user2=18
+[2026-02-08 18:39:57] STEP 4 OK: customer=18(kuzeyte3), bot=5(Elena, type=bot)
+[2026-02-08 18:39:57] STEP 5 OK: Bot profile found
+[2026-02-08 18:39:57] STEP 6: Last message id=1517, sender_id=18, sender_type=customer, content=selam
+[2026-02-08 18:39:57] STEP 6 OK: Last message is from customer
+[2026-02-08 18:39:57] STEP 7: msgId=1517, delay=35s, elapsed=-10748s, created_at=2026-02-08 21:39:05
+[2026-02-08 18:39:57] STOP: Waiting for delay. remaining=10783s
+[2026-02-08 18:40:01] === REQUEST: action=process, conv=59 ===
+[2026-02-08 18:40:01] ENV file: /home/kuzeyazi/public_html/datingtp/admin/../.env
+[2026-02-08 18:40:01] OpenAI Key: sk-proj-UG..., Model: gpt-4o-mini
+[2026-02-08 18:40:01] conversation_auto_reply table OK
+[2026-02-08 18:40:01] Delay settings: min=15, max=45
+[2026-02-08 18:40:01] Routing to action: process
+[2026-02-08 18:40:01] --- processAutoReply START ---
+[2026-02-08 18:40:01] STEP 1 OK: API key exists
+[2026-02-08 18:40:01] STEP 2 OK: Auto-reply is active
+[2026-02-08 18:40:01] STEP 3 OK: Conversation found, user1=5, user2=18
+[2026-02-08 18:40:01] STEP 4 OK: customer=18(kuzeyte3), bot=5(Elena, type=bot)
+[2026-02-08 18:40:01] STEP 5 OK: Bot profile found
+[2026-02-08 18:40:01] STEP 6: Last message id=1517, sender_id=18, sender_type=customer, content=selam
+[2026-02-08 18:40:01] STEP 6 OK: Last message is from customer
+[2026-02-08 18:40:01] STEP 7: msgId=1517, delay=35s, elapsed=-10744s, created_at=2026-02-08 21:39:05
+[2026-02-08 18:40:01] STOP: Waiting for delay. remaining=10779s
+[2026-02-08 18:40:04] === REQUEST: action=process, conv=59 ===
+[2026-02-08 18:40:04] ENV file: /home/kuzeyazi/public_html/datingtp/admin/../.env
+[2026-02-08 18:40:04] OpenAI Key: sk-proj-UG..., Model: gpt-4o-mini
+[2026-02-08 18:40:04] conversation_auto_reply table OK
+[2026-02-08 18:40:04] Delay settings: min=15, max=45
+[2026-02-08 18:40:04] Routing to action: process
+[2026-02-08 18:40:04] --- processAutoReply START ---
+[2026-02-08 18:40:04] STEP 1 OK: API key exists
+[2026-02-08 18:40:04] STEP 2 OK: Auto-reply is active
+[2026-02-08 18:40:04] STEP 3 OK: Conversation found, user1=5, user2=18
+[2026-02-08 18:40:04] STEP 4 OK: customer=18(kuzeyte3), bot=5(Elena, type=bot)
+[2026-02-08 18:40:04] STEP 5 OK: Bot profile found
+[2026-02-08 18:40:04] STEP 6: Last message id=1517, sender_id=18, sender_type=customer, content=selam
+[2026-02-08 18:40:04] STEP 6 OK: Last message is from customer
+[2026-02-08 18:40:04] STEP 7: msgId=1517, delay=35s, elapsed=-10741s, created_at=2026-02-08 21:39:05
+[2026-02-08 18:40:04] STOP: Waiting for delay. remaining=10776s
+[2026-02-08 18:40:07] === REQUEST: action=process, conv=59 ===
+[2026-02-08 18:40:07] ENV file: /home/kuzeyazi/public_html/datingtp/admin/../.env
+[2026-02-08 18:40:07] OpenAI Key: sk-proj-UG..., Model: gpt-4o-mini
+[2026-02-08 18:40:07] conversation_auto_reply table OK
+[2026-02-08 18:40:07] Delay settings: min=15, max=45
+[2026-02-08 18:40:07] Routing to action: process
+[2026-02-08 18:40:07] --- processAutoReply START ---
+[2026-02-08 18:40:07] STEP 1 OK: API key exists
+[2026-02-08 18:40:07] STEP 2 OK: Auto-reply is active
+[2026-02-08 18:40:07] STEP 3 OK: Conversation found, user1=5, user2=18
+[2026-02-08 18:40:07] STEP 4 OK: customer=18(kuzeyte3), bot=5(Elena, type=bot)
+[2026-02-08 18:40:07] STEP 5 OK: Bot profile found
+[2026-02-08 18:40:07] STEP 6: Last message id=1517, sender_id=18, sender_type=customer, content=selam
+[2026-02-08 18:40:07] STEP 6 OK: Last message is from customer
+[2026-02-08 18:40:07] STEP 7: msgId=1517, delay=35s, elapsed=-10738s, created_at=2026-02-08 21:39:05
+[2026-02-08 18:40:07] STOP: Waiting for delay. remaining=10773s
+[2026-02-08 18:40:10] === REQUEST: action=process, conv=59 ===
+[2026-02-08 18:40:10] ENV file: /home/kuzeyazi/public_html/datingtp/admin/../.env
+[2026-02-08 18:40:10] OpenAI Key: sk-proj-UG..., Model: gpt-4o-mini
+[2026-02-08 18:40:10] conversation_auto_reply table OK
+[2026-02-08 18:40:10] Delay settings: min=15, max=45
+[2026-02-08 18:40:10] Routing to action: process
+[2026-02-08 18:40:10] --- processAutoReply START ---
+[2026-02-08 18:40:10] STEP 1 OK: API key exists
+[2026-02-08 18:40:10] STEP 2 OK: Auto-reply is active
+[2026-02-08 18:40:10] STEP 3 OK: Conversation found, user1=5, user2=18
+[2026-02-08 18:40:10] STEP 4 OK: customer=18(kuzeyte3), bot=5(Elena, type=bot)
+[2026-02-08 18:40:10] STEP 5 OK: Bot profile found
+[2026-02-08 18:40:10] STEP 6: Last message id=1517, sender_id=18, sender_type=customer, content=selam
+[2026-02-08 18:40:10] STEP 6 OK: Last message is from customer
+[2026-02-08 18:40:10] STEP 7: msgId=1517, delay=35s, elapsed=-10735s, created_at=2026-02-08 21:39:05
+[2026-02-08 18:40:10] STOP: Waiting for delay. remaining=10770s
+[2026-02-08 18:40:13] === REQUEST: action=process, conv=59 ===
+[2026-02-08 18:40:13] ENV file: /home/kuzeyazi/public_html/datingtp/admin/../.env
+[2026-02-08 18:40:13] OpenAI Key: sk-proj-UG..., Model: gpt-4o-mini
+[2026-02-08 18:40:13] conversation_auto_reply table OK
+[2026-02-08 18:40:13] Delay settings: min=15, max=45
+[2026-02-08 18:40:13] Routing to action: process
+[2026-02-08 18:40:13] --- processAutoReply START ---
+[2026-02-08 18:40:13] STEP 1 OK: API key exists
+[2026-02-08 18:40:13] STEP 2 OK: Auto-reply is active
+[2026-02-08 18:40:13] STEP 3 OK: Conversation found, user1=5, user2=18
+[2026-02-08 18:40:13] STEP 4 OK: customer=18(kuzeyte3), bot=5(Elena, type=bot)
+[2026-02-08 18:40:13] STEP 5 OK: Bot profile found
+[2026-02-08 18:40:13] STEP 6: Last message id=1517, sender_id=18, sender_type=customer, content=selam
+[2026-02-08 18:40:13] STEP 6 OK: Last message is from customer
+[2026-02-08 18:40:13] STEP 7: msgId=1517, delay=35s, elapsed=-10732s, created_at=2026-02-08 21:39:05
+[2026-02-08 18:40:13] STOP: Waiting for delay. remaining=10767s
+[2026-02-08 18:40:16] === REQUEST: action=process, conv=59 ===
+[2026-02-08 18:40:16] ENV file: /home/kuzeyazi/public_html/datingtp/admin/../.env
+[2026-02-08 18:40:16] OpenAI Key: sk-proj-UG..., Model: gpt-4o-mini
+[2026-02-08 18:40:16] conversation_auto_reply table OK
+[2026-02-08 18:40:16] Delay settings: min=15, max=45
+[2026-02-08 18:40:16] Routing to action: process
+[2026-02-08 18:40:16] --- processAutoReply START ---
+[2026-02-08 18:40:16] STEP 1 OK: API key exists
+[2026-02-08 18:40:16] STEP 2 OK: Auto-reply is active
+[2026-02-08 18:40:16] STEP 3 OK: Conversation found, user1=5, user2=18
+[2026-02-08 18:40:16] STEP 4 OK: customer=18(kuzeyte3), bot=5(Elena, type=bot)
+[2026-02-08 18:40:16] STEP 5 OK: Bot profile found
+[2026-02-08 18:40:16] STEP 6: Last message id=1517, sender_id=18, sender_type=customer, content=selam
+[2026-02-08 18:40:16] STEP 6 OK: Last message is from customer
+[2026-02-08 18:40:16] STEP 7: msgId=1517, delay=35s, elapsed=-10729s, created_at=2026-02-08 21:39:05
+[2026-02-08 18:40:16] STOP: Waiting for delay. remaining=10764s
+[2026-02-08 18:40:19] === REQUEST: action=process, conv=59 ===
+[2026-02-08 18:40:19] ENV file: /home/kuzeyazi/public_html/datingtp/admin/../.env
+[2026-02-08 18:40:19] OpenAI Key: sk-proj-UG..., Model: gpt-4o-mini
+[2026-02-08 18:40:19] conversation_auto_reply table OK
+[2026-02-08 18:40:19] Delay settings: min=15, max=45
+[2026-02-08 18:40:19] Routing to action: process
+[2026-02-08 18:40:19] --- processAutoReply START ---
+[2026-02-08 18:40:19] STEP 1 OK: API key exists
+[2026-02-08 18:40:19] STEP 2 OK: Auto-reply is active
+[2026-02-08 18:40:19] STEP 3 OK: Conversation found, user1=5, user2=18
+[2026-02-08 18:40:19] STEP 4 OK: customer=18(kuzeyte3), bot=5(Elena, type=bot)
+[2026-02-08 18:40:19] STEP 5 OK: Bot profile found
+[2026-02-08 18:40:19] STEP 6: Last message id=1517, sender_id=18, sender_type=customer, content=selam
+[2026-02-08 18:40:19] STEP 6 OK: Last message is from customer
+[2026-02-08 18:40:19] STEP 7: msgId=1517, delay=35s, elapsed=-10726s, created_at=2026-02-08 21:39:05
+[2026-02-08 18:40:19] STOP: Waiting for delay. remaining=10761s
+[2026-02-08 18:40:22] === REQUEST: action=process, conv=59 ===
+[2026-02-08 18:40:22] ENV file: /home/kuzeyazi/public_html/datingtp/admin/../.env
+[2026-02-08 18:40:22] OpenAI Key: sk-proj-UG..., Model: gpt-4o-mini
+[2026-02-08 18:40:22] conversation_auto_reply table OK
+[2026-02-08 18:40:22] Delay settings: min=15, max=45
+[2026-02-08 18:40:22] Routing to action: process
+[2026-02-08 18:40:22] --- processAutoReply START ---
+[2026-02-08 18:40:22] STEP 1 OK: API key exists
+[2026-02-08 18:40:22] STEP 2 OK: Auto-reply is active
+[2026-02-08 18:40:22] STEP 3 OK: Conversation found, user1=5, user2=18
+[2026-02-08 18:40:22] STEP 4 OK: customer=18(kuzeyte3), bot=5(Elena, type=bot)
+[2026-02-08 18:40:22] STEP 5 OK: Bot profile found
+[2026-02-08 18:40:22] STEP 6: Last message id=1517, sender_id=18, sender_type=customer, content=selam
+[2026-02-08 18:40:22] STEP 6 OK: Last message is from customer
+[2026-02-08 18:40:22] STEP 7: msgId=1517, delay=35s, elapsed=-10723s, created_at=2026-02-08 21:39:05
+[2026-02-08 18:40:22] STOP: Waiting for delay. remaining=10758s

@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "668063776884",
+    "project_id": "datingtp-25ee1",
+    "storage_bucket": "datingtp-25ee1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:668063776884:android:939b751b13db372ee1d121",
+        "android_client_info": {
+          "package_name": "com.example.datingtp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAD94qEdDIyV-lQHNqZ6iKgVd1PHUCldGk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:668063776884:android:939b751b13db372ee1d121",
+        "android_client_info": {
+          "package_name": "com.datingtp.yunvichat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAD94qEdDIyV-lQHNqZ6iKgVd1PHUCldGk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

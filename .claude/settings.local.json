@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:kuzeyazilim.com)",
+      "Bash(curl:*)",
+      "Bash(flutter run:*)",
+      "Bash(taskkill:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(wc:*)",
+      "Bash(php -l:*)",
+      "Bash(ls:*)",
+      "Bash(find:*)",
+      "Bash(xxd:*)",
+      "Bash(flutter analyze:*)",
+      "Bash(flutter pub add:*)",
+      "Bash(dir:*)",
+      "WebFetch(domain:docs.x.ai)"
+    ]
+  }
+}

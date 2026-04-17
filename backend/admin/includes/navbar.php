@@ -1,0 +1,1 @@
+<!-- Navbar kaldırıldı - kullanıcı bilgileri sidebar'da -->

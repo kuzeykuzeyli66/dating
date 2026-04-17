@@ -1,0 +1,21 @@
+{
+    "name": "Yunvi",
+    "short_name": "Yunvi",
+    "description": "Canlı Video Sohbet & Yeni İnsanlarla Tanış",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#F56D93",
+    "theme_color": "#9F23FF",
+    "icons": [
+        {
+            "src": "favicon.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "favicon.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
